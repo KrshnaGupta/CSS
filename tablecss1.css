@@ -1,0 +1,36 @@
+body {
+    margin: 0px;
+    padding: 0px;
+
+}
+html,*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+div {
+    width: 600px;
+
+    height: 400px;
+    background-color: #ff00cc;
+    border-color: black ;
+    margin: 0 auto;
+    display: flex;
+
+    
+    
+
+}
+img{
+    height: 300px;
+    padding-top: 50px;
+    
+}
+
+    
+
+img{
+    border: 1px solid #000000;
+    margin: 1px auto;
+}
